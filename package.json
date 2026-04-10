@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-webhook-server",
+  "version": "1.0.0",
+  "description": "Standalone WhatsApp webhook server for OpenClaw - receives HTTP requests and sends WhatsApp messages via OpenClaw CLI",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "keywords": [
+    "whatsapp",
+    "webhook",
+    "openclaw",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
